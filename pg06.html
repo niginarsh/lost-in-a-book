@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Final Chapter</title>
+
+<style>
+body {
+    background-color: #191923;
+    color: #e5dfdc;
+    font-family: Georgia, serif;
+    text-align: center;
+    margin: 0;
+    padding: 30px;
+}
+main {
+    max-width: 800px;
+    margin: auto;
+}
+h1 {
+    font-size: 42px;
+}
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+a {
+    display: inline-block;
+    background-color: #51465f;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 20px;
+}
+a:hover {
+    background-color: #796989;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<p>Ending II</p>
+
+<h1>The Final Chapter</h1>
+
+<img src="images/death.png" alt="A lonely gravestone in an enchanted forest">
+
+<div id="forest">
+    <p>You follow the voice deeper into the dark forest. Suddenly, the friendly whispers turn into terrifying laughter.</p>
+
+    <p>A dark creature appears from behind the trees.</p>
+
+    <p>You realize that the voice was never trying to help you. It was leading you into a trap.</p>
+
+    <p>Unfortunately, it is already too late.</p>
+</div>
+
+<div id="castle" hidden>
+    <p>You reach for the artifact, hoping its magic will send you home.</p>
+
+    <p>The moment you touch it, its golden light turns black. An ancient curse awakens, and you begin to lose your strength.</p>
+
+    <p>The artifact was never meant to grant wishes. It was cursed from the beginning.</p>
+</div>
+
+<p>Your eyes slowly close, and everything disappears into darkness.</p>
+
+<p>Somewhere in the real world, the mysterious book closes on its own.</p>
+
+<p>Your adventure has become another forgotten story hidden within its pages.</p>
+
+<p>The book returns to silence, waiting for its next curious reader.</p>
+
+<p><i>Not every fairy tale has a happy ending.</i></p>
+
+<h2>THE END</h2>
+
+<a href="index.html">Try Again</a>
+
+</main>
+
+<script>
+const from = new URLSearchParams(window.location.search).get("from");
+
+if (from === "castle") {
+    document.getElementById("forest").hidden = true;
+    document.getElementById("castle").hidden = false;
+}
+</script>
+
+</body>
+</html>

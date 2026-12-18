@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Return Home</title>
+
+<style>
+body {
+    background-color: #f5eddf;
+    color: #493525;
+    font-family: Georgia, serif;
+    text-align: center;
+    margin: 0;
+    padding: 30px;
+}
+main {
+    max-width: 800px;
+    margin: auto;
+}
+h1 {
+    font-size: 42px;
+}
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+a {
+    display: inline-block;
+    background-color: #785638;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 20px;
+}
+a:hover {
+    background-color: #a17b50;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<p>Ending I</p>
+
+<h1>Return Home</h1>
+
+<img src="images/home.png" alt="A magical portal leading back to the library">
+
+<div id="forest">
+    <p>You follow the golden light until it leads you to a glowing portal hidden beneath an enormous ancient tree. Through the portal, you recognize the familiar library.</p>
+</div>
+
+<div id="village" hidden>
+    <p>With a heavy heart, you say goodbye to the person you have grown to love. You promise to never forget the wonderful moments you shared before walking toward the portal.</p>
+</div>
+
+<p>You take one final look at the magical world and step through the portal.</p>
+
+<p>Suddenly, you are back in the library. Everything looks exactly as it did before, as if no time has passed.</p>
+
+<p>The mysterious book is still in your hands, but its pages are now completely blank.</p>
+
+<p>You smile and gently close it.</p>
+
+<p>Although your adventure has ended, the memories of that magical world will stay with you forever.</p>
+
+<p><i>Some adventures end, but their magic never truly disappears.</i></p>
+
+<h2>THE END</h2>
+
+<a href="index.html">Play Again</a>
+
+</main>
+
+<script>
+const from = new URLSearchParams(window.location.search).get("from");
+
+if (from === "village") {
+    document.getElementById("forest").hidden = true;
+    document.getElementById("village").hidden = false;
+}
+</script>
+
+</body>
+</html>

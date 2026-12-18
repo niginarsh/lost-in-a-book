@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A New Beginning</title>
+
+<style>
+body {
+    background-color: #f9eee8;
+    color: #63454a;
+    font-family: Georgia, serif;
+    text-align: center;
+    margin: 0;
+    padding: 30px;
+}
+main {
+    max-width: 800px;
+    margin: auto;
+}
+h1 {
+    font-size: 42px;
+}
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+a {
+    display: inline-block;
+    background-color: #a66e78;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 20px;
+}
+a:hover {
+    background-color: #bf8d96;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<p>Ending III</p>
+
+<h1>A New Beginning</h1>
+
+<img src="images/wedding.png" alt="A beautiful wedding altar in an enchanted garden">
+
+<div id="village">
+    <p>You watch the portal slowly disappear and turn toward the person standing beside you.</p>
+
+    <p>You take their hand and smile.</p>
+
+    <p>Instead of returning to your old life, you decide to discover what the future holds for the two of you.</p>
+</div>
+
+<div id="castle" hidden>
+    <p>You leave the artifact behind, break the magical barrier, and escape the castle together.</p>
+
+    <p>To thank you for saving their life, the stranger invites you to stay in a nearby village.</p>
+
+    <p>You begin spending more time together, exploring the magical world, laughing, and sharing your dreams. Little by little, your friendship turns into love.</p>
+</div>
+
+<p>Months turn into years, and the magical world becomes your new home.</p>
+
+<p>You build a beautiful life together, filled with laughter, love, and exciting adventures.</p>
+
+<p>One evening, surrounded by flowers, floating lanterns, and your closest friends, the two of you get married.</p>
+
+<p>You sometimes remember your old world, but you no longer wish to return.</p>
+
+<p>You have found love, happiness, and a place where you truly belong.</p>
+
+<p><i>Perhaps you were never really lost in a book.</i></p>
+
+<p><i>Perhaps you were simply finding your way home.</i></p>
+
+<h2>HAPPILY EVER AFTER</h2>
+
+<a href="index.html">Play Again</a>
+
+</main>
+
+<script>
+const from = new URLSearchParams(window.location.search).get("from");
+
+if (from === "castle") {
+    document.getElementById("village").hidden = true;
+    document.getElementById("castle").hidden = false;
+}
+</script>
+
+</body>
+</html>

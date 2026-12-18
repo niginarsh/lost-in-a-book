@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Choose Your Path</title>
+
+<style>
+body {
+    background-color: #f5eddf;
+    color: #493525;
+    font-family: Georgia, serif;
+    text-align: center;
+    margin: 0;
+    padding: 30px;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 42px;
+}
+
+p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.choice {
+    width: 30%;
+    min-width: 200px;
+    color: #493525;
+    text-decoration: none;
+    transition: transform 0.2s;
+}
+
+.choice img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #b39770;
+}
+
+.choice:hover {
+    transform: translateY(-5px);
+}
+
+.choice h2 {
+    font-size: 24px;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<h1>Choose Your Path</h1>
+
+<p>You open your eyes and find yourself in a beautiful magical world. Floating islands fill the sky, colorful creatures fly above the mountains, and tiny lights dance in the air.</p>
+
+<p>You turn around, but the portal that brought you here has disappeared.</p>
+
+<p>In front of you are three paths. One leads into a mysterious forest, another toward a charming village, and the last toward an ancient castle.</p>
+
+<p>Perhaps one of these places holds the secret to returning home.</p>
+
+<h2>Where will you go?</h2>
+
+<div class="choices">
+
+<a class="choice" href="pg02.html">
+    <img src="images/forest.png" alt="Enchanted forest">
+    <h2>Forest</h2>
+</a>
+
+<a class="choice" href="pg03.html">
+    <img src="images/village.png" alt="Enchanted village">
+    <h2>Village</h2>
+</a>
+
+<a class="choice" href="pg04.html">
+    <img src="images/castle.png" alt="Mysterious castle">
+    <h2>Castle</h2>
+</a>
+
+</div>
+
+</main>
+</body>
+</html>
